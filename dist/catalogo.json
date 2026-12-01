@@ -1,0 +1,109 @@
+[
+  {
+    "group": "ANA",
+    "name": "geoft_bho_ach_otto_nivel_04.gpkg",
+    "bytes": 489525248,
+    "local": "../../DADOS_BAIXADOS_ANA/geoft_bho_ach_otto_nivel_04.gpkg",
+    "cloud": "https://atlas-paulo-freire-arquivos-ana.catarina-franc450086.chatgpt.site/ana/geoft_bho_ach_otto_nivel_04.gpkg",
+    "sha256": "457fa9553589c90305d90c28d60b9bc0aaab8570986a6c707fe1b6105b81512f",
+    "external": true
+  },
+  {
+    "group": "IBGE",
+    "name": "AM_Municipios_2024.zip",
+    "bytes": 9485636,
+    "local": "../../DADOS_BAIXADOS_IBGE/AM_Municipios_2024.zip",
+    "cloud": "downloads/ibge/AM_Municipios_2024.zip",
+    "sha256": "017c5275b85342dbdc5129712885d3670d4791f2960d8bff910889ac9bff472c"
+  },
+  {
+    "group": "IBGE",
+    "name": "bc_250_shapefiles_2026_03_03.zip",
+    "bytes": 797592054,
+    "local": "../../DADOS_BAIXADOS_IBGE/bc_250_shapefiles_2026_03_03.zip",
+    "cloud": "https://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bc250/versao2025/shapefiles/bc_250_shapefiles_2026_03_03.zip",
+    "sha256": null,
+    "external": true
+  },
+  {
+    "group": "INCRA",
+    "name": "Assentamento Brasil_AM.zip",
+    "bytes": 2152381,
+    "local": "../../DADOS_BAIXADOS_INCRA/Assentamento Brasil_AM.zip",
+    "cloud": "downloads/incra/Assentamento Brasil_AM.zip",
+    "sha256": "aba812d81e3d22786938fa960de41ca304154390f9cda3e41004af0cf2405559"
+  },
+  {
+    "group": "INCRA",
+    "name": "Assentamento Federal_AM.zip",
+    "bytes": 1005375,
+    "local": "../../DADOS_BAIXADOS_INCRA/Assentamento Federal_AM.zip",
+    "cloud": "downloads/incra/Assentamento Federal_AM.zip",
+    "sha256": "6643ea4970d700268b45cf34cfbfeb6a9beba2deff39546b42c2a7c54205c124"
+  },
+  {
+    "group": "INCRA",
+    "name": "Assentamento Reconhecimento_AM.zip",
+    "bytes": 1148439,
+    "local": "../../DADOS_BAIXADOS_INCRA/Assentamento Reconhecimento_AM.zip",
+    "cloud": "downloads/incra/Assentamento Reconhecimento_AM.zip",
+    "sha256": "0260c3b1d2e0b0b02c722ea52088db97f58c3321f7f140692586dc3c1cdd4c6a"
+  },
+  {
+    "group": "INCRA",
+    "name": "Imóvel certificado SNCI Brasil_AM.zip",
+    "bytes": 744480,
+    "local": "../../DADOS_BAIXADOS_INCRA/Imóvel certificado SNCI Brasil_AM.zip",
+    "cloud": "downloads/incra/Imóvel certificado SNCI Brasil_AM.zip",
+    "sha256": "1c2e54ac093c3c7307aa822f3779b05113186e6f905d0466eb87f0a08d8e12fa"
+  },
+  {
+    "group": "INCRA",
+    "name": "Sigef Brasil_AM.zip",
+    "bytes": 13697553,
+    "local": "../../DADOS_BAIXADOS_INCRA/Sigef Brasil_AM.zip",
+    "cloud": "downloads/incra/Sigef Brasil_AM.zip",
+    "sha256": "e8be10de5655a134964e4199223791d4f7c54bd0687f697fac7d2c70768dc64b"
+  },
+  {
+    "group": "INCRA",
+    "name": "Sigef Privado_AM.zip",
+    "bytes": 9005705,
+    "local": "../../DADOS_BAIXADOS_INCRA/Sigef Privado_AM.zip",
+    "cloud": "downloads/incra/Sigef Privado_AM.zip",
+    "sha256": "db7a68d9b0cdf4fc085b6dcd98c50f0bbcdba6cdbe26f26d1ba9af362a6673be"
+  },
+  {
+    "group": "INCRA",
+    "name": "Sigef Público_AM.zip",
+    "bytes": 4622540,
+    "local": "../../DADOS_BAIXADOS_INCRA/Sigef Público_AM.zip",
+    "cloud": "downloads/incra/Sigef Público_AM.zip",
+    "sha256": "217ee0a18e8a83c76833da16aed12455f7233a480eb53b18abf6c329bb3de8d5"
+  },
+  {
+    "group": "INCRA",
+    "name": "Áreas de Quilombolas_AM.zip",
+    "bytes": 52383,
+    "local": "../../DADOS_BAIXADOS_INCRA/Áreas de Quilombolas_AM.zip",
+    "cloud": "downloads/incra/Áreas de Quilombolas_AM.zip",
+    "sha256": "71fa82d4d78ff90d491c15142f17cbf984937503115406f07134185f52612c88"
+  },
+  {
+    "group": "TERRABRASILIS",
+    "name": "conservation_units_legal_amazon.zip",
+    "bytes": 15354926,
+    "local": "../../DADOS_BAIXADOS_TERRABRASILIS/conservation_units_legal_amazon.zip",
+    "cloud": "downloads/terrabrasilis/conservation_units_legal_amazon.zip",
+    "sha256": "bbd9bc1445f797fb4e007e6414afddb7f0007b2ef5ff238d3c6b29a8224f4d34"
+  },
+  {
+    "group": "TERRABRASILIS",
+    "name": "hydrography_amazonia_legal_v20261016.zip",
+    "bytes": 40544058,
+    "local": "../../DADOS_BAIXADOS_TERRABRASILIS/hydrography_amazonia_legal_v20261016.zip",
+    "cloud": "downloads/terrabrasilis/hydrography_amazonia_legal_v20261016.html",
+    "multipart": true,
+    "sha256": "139bbbb839a1caefe5471e952a285ad0dc22fed7729d23c38ff9f963141a8f05"
+  }
+]

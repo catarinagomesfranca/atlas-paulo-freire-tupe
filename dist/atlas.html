@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103a36">
+  <meta name="description" content="Atlas de consulta territorial da Escola Municipal Paulo Freire, Agrovila Amazonino Mendes, Manaus.">
+  <title>Atlas Territorial da Escola Municipal Paulo Freire e Ecomuseu Tarumã</title>
+  <link rel="stylesheet" href="assets/leaflet.css">
+  <link rel="stylesheet" href="styles.css?v=20261104e">
+</head>
+<body>
+  <a class="skip" href="#workspace">Ir para o conteúdo</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Navegação do atlas">
+      <div class="identity"><div class="seal">⌖</div><div class="identity-copy"><strong>ATLAS<br>TERRITORIAL</strong><span class="identity-detail">Escola Municipal Paulo Freire e Ecomuseu Tarumã</span><small>Manaus · Amazonas</small></div></div>
+      <div class="sidebar-intro"><span class="eyebrow siged-reference">Acesso no sistema SIGED na aba Documentos 2025.18000.19344.9.173064</span></div>
+      <nav id="menu" aria-label="Seções">
+        <div class="nav-group"><span class="nav-number">01</span><h2>Portais oficiais</h2><button data-kind="portal" data-id="sigef">SIGEF <span>↗</span></button><button data-kind="portal" data-id="incra">INCRA <span>↗</span></button><button data-kind="portal" data-id="ana">ANA <span>↗</span></button><button data-kind="portal" data-id="car">CAR <span>↗</span></button><button data-kind="portal" data-id="terrabrasilis">TerraBrasilis · INPE <span>↗</span></button></div>
+        <div class="nav-group"><span class="nav-number">02</span><h2>Dados baixados</h2><button data-kind="data" data-id="ANA">ANA <span>→</span></button><button data-kind="data" data-id="IBGE">IBGE <span>→</span></button><button data-kind="data" data-id="INCRA">INCRA <span>→</span></button><button data-kind="data" data-id="TERRABRASILIS">TerraBrasilis <span>→</span></button></div>
+        <div class="nav-group"><span class="nav-number">03</span><h2>Mapas temáticos</h2><button data-kind="map" data-id="localizacao" class="active">Localização da escola <span>◎</span></button><button data-kind="map" data-id="bioma">Bioma amazônico <span>◎</span></button><button data-kind="map" data-id="rds">RDS do Tupé <span>◎</span></button><button data-kind="map" data-id="hidrografia">Hidrografia <span>◎</span></button><button data-kind="map" data-id="bacia">Bacia hidrográfica <span>◎</span></button><button data-kind="map" data-id="vegetacao">Vegetação e floresta <span>◎</span></button><button data-kind="map" data-id="fundiario">Gleba e parcelas <span>◎</span></button><button data-kind="map" data-id="ocupacao">Ocupação cadastrada <span>◎</span></button><button data-kind="map" data-id="dimensao">Dimensão das parcelas <span>◎</span></button></div>
+        <div class="nav-group"><span class="nav-number">04</span><h2>Pesquisa científica</h2><button data-kind="research" data-id="research">5 estudos da região <span>→</span></button></div>
+        <div class="nav-group"><span class="nav-number">05</span><h2>Leis e fontes</h2><button data-kind="laws" data-id="laws">Diretório normativo <span>→</span></button></div>
+        <div class="nav-group"><span class="nav-number">06</span><h2>Mapas conceituais</h2><button data-kind="concept" data-id="concept">Mapas dos textos <span>→</span></button></div>
+      </nav>
+      <div class="sidebar-foot">Base de trabalho para conferência técnica · 22 out. 2026</div>
+    </aside>
+    <main id="workspace" class="workspace">
+      <div class="institutional-banner institutional-banner-top"><img src="assets/identidade-semed/banner-cabecalho-semed-manaus.png" alt="SEMED e Prefeitura de Manaus: geotecnologia a serviço de uma educação que transforma territórios" width="2170" height="725"></div>
+      <header class="topbar"><div><span class="top-kicker">AGROVILA AMAZONINO MENDES · RDS DO TUPÉ</span><h1>Escola Municipal Paulo Freire <em>/ atlas territorial</em></h1></div></header>
+      <section id="map-view" class="view">
+        <div class="view-heading"><div><span class="eyebrow" id="map-kicker">03 / MAPAS TEMÁTICOS</span><h2 id="map-title">Localização da escola</h2><p id="map-summary">Comece pelo ponto cadastral da escola e pelo contorno histórico da planta de 2017.</p></div><button class="minor-button" id="reset-map">Centralizar área de estudo</button></div>
+        <div class="map-layout"><div class="map-visual"><div class="map-toolbar" id="map-toolbar" role="group" aria-label="Visualização da localização"><button class="map-tab active" type="button" data-view="municipal" aria-pressed="true">Imagem Manaus 2024</button><button class="map-tab" type="button" data-view="earth" aria-pressed="false">Google Earth Pro</button><button class="map-tab" type="button" data-view="google" aria-pressed="false">Google Maps</button></div><div class="map-frame"><div id="map" role="application" aria-label="Mapa interativo da Escola Municipal Paulo Freire"></div><div id="earth-map-panel" class="alternate-map" hidden><img id="earth-map-image" src="assets/google-earth-pro-escola.jpg" alt="Imagem da Escola Municipal Paulo Freire e entorno exportada do Google Earth Pro" draggable="false"><div class="earth-controls" role="group" aria-label="Zoom da imagem"><button id="earth-zoom-in" type="button" aria-label="Ampliar imagem">+</button><button id="earth-zoom-out" type="button" aria-label="Reduzir imagem">−</button><button id="earth-zoom-reset" type="button" aria-label="Restaurar imagem">⤢</button><output id="earth-zoom-level">100%</output></div></div><div id="google-map-panel" class="alternate-map" hidden><iframe id="google-map-frame" title="Localização da escola no Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><div class="north" id="north-indicator" role="img" aria-label="Norte"><svg viewBox="0 0 56 56" aria-hidden="true" focusable="false"><path class="north-ring" d="M14 12 A23 23 0 1 0 42 12"/><text x="28" y="13" text-anchor="middle">N</text><path class="north-arrow" d="M28 17 L41 45 L28 37 L15 45 Z"/><path class="north-fold" d="M28 17 L28 37 L15 45 Z"/></svg></div><div class="map-credit" id="map-credit">Imagem rural 2024: Prefeitura de Manaus · cadastro escolar e planta de 2017 · SIRGAS 2000</div></div></div><div class="map-panel"><div class="panel-overline">LEGENDA E LEITURA</div><div id="map-legend"></div><div class="map-divider"></div><p id="map-note"></p><div class="map-source"><span>FONTE DAS CAMADAS</span><p id="map-source"></p></div><div class="map-facts"><span>Centro de referência</span><strong>2,9687408° S<br>60,2104998° O</strong><small>Coordenada cadastral aproximada. Não representa perímetro ou título.</small></div><a href="https://www.google.com/maps/search/?api=1&amp;query=-2.9687408%2C-60.2104998" target="_blank" rel="noopener" class="map-external">Abrir no Google Maps ↗</a></div></div>
+        <div class="map-bottom"><div><span>ESCOLA</span><strong>Ponto do cadastro escolar de 2025</strong></div><div><span>CONTORNO</span><strong>Planta histórica de 2017</strong></div><div><span>MUSEU</span><strong>Área hipotética de croqui; limite oficial não confirmado</strong></div></div>
+      </section>
+      <section id="content-view" class="view" hidden><div class="view-heading"><div><span class="eyebrow" id="content-kicker"></span><h2 id="content-title"></h2><p id="content-summary"></p></div><button class="minor-button" id="back-map">Voltar ao mapa</button></div><div id="content-body"></div></section>
+      <footer class="footer">Atlas de apoio à análise do processo 2025.18000.19344.9.173064. Consulta cartográfica não comprova dominialidade, limites atuais ou localização independente do museu.</footer>
+      <div class="institutional-banner-bottom"><div class="footer-credits"><strong>DGTI · Geotecnologia</strong><span class="footer-credits-kicker">Dados · território · planejamento</span><p>Setor: DGTI — Divisão de Gestão da Tecnologia da Informação</p><p>Edições no site: Catarina Gomes França, Técnica Municipal em Geoprocessamento</p><p>Orientações: Charles Silva de Araújo, Chefe do setor</p><p>Orientações e edições: outubro e novembro de 2026</p></div></div>
+    </main>
+  </div>
+  <script src="assets/leaflet.js"></script><script src="assets/dados-locais.js?v=20261104f"></script><script src="assets/mapas-conceituais/catalogo.js?v=20261103c"></script><script src="app.js?v=20261127a"></script>
+</body>
+</html>
